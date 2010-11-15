@@ -1,4 +1,4 @@
-== Running Gene Set analyses
+*[[Home|Home]]  |  [[Previous|Tutorials-3:-Correction-for-multiple-testing]]  |  [[Next|Tutorials-5:-Network-analyses]]*
 
 Gene-Set Analyses are a group of bioinformatic analyses aiming to interpret results from genome-wide or large scale experiments using predefined groups of genes. For example, in a gene-expression study after assessing the differential expression of each gene (each probe) you may want to explore if the differentially expressed genes cluster in a known biological pathway or genes know to be regulated by a transcription factor. There is extensive literature in gene-set analyses, also known as pathway analyses, and several software are freely available to run these analysis. However, few of them are design to take into account the complexities of genome-wide association studies as the Linkage Disequilibrium between genetic markers and thus genes’ signal. We decided to partially fill this gap by implementing a popular GSA algorithm and developing in the same software the necessary corrections to perform GSA on genome-wide association studies results. We have implemented the PAGE: parametric analysis of gene set enrichment introduced by Kim and Volsky (2005).
 
@@ -132,3 +132,5 @@ The output present several columns: gene-set name, raw p-value, raw z-score, Num
  no1Pathway    7.268e-01    -0.603    8.367e-01    -0.981    -0.083    0.027    0.11226    Actions of Nitric Oxide in the Heart
 
 The additional columns have the information for the empirical p-value and empirical z-score.
+
+*[[Home|Home]]  |  [[Previous|Tutorials-3:-Correction-for-multiple-testing]]  |  [[Next|Tutorials-5:-Network-analyses]]*
