@@ -14,5 +14,20 @@ Check out our paper for more detail, click here.
 * Tutorial 5 Perform a Network Analysis to reveal regions of the interaction enriched on association signalsBullet list item
 
 ## Check our downloads page for link to the software and additional utility files provided
+* To download the FORGE software and and example files from the GIT website click here.
+      * If you have GIT installed in your system and which to obtain the most updated version of the code, do:
+`$ git clone  git://github.com/inti/FORGE.git master`
+
+      * To update the code, go the the same directory and do
+`$ git pull`
+
+* Download the SNP-to-Gene mapping based on the Ensembl human genome annotation:
+      * Download the perl script to perform a new SNP-to-Gene mapping and check our tutorials.
+      * Ensembl data base version 56
+      * Ensembl data base version 59
+
+* Download the gsa.pl script to perform the gene-set enrichment analysis. Read out tutorial on GSA analysis with the  FORGE gene p-values
+
+* Calculate_add_LFDR_values.R for the R script to add Local FDR values to the FORGE output. See the section on our Running FORGE tutorial for instructions  
 
 ## If you whish to know more details about the methods check out our papers and the references.
