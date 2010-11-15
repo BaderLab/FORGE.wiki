@@ -1,3 +1,5 @@
+*[[Home|Home]]  |  [[Previous|Tutorials-2:-Running-FORGE]]  |  [[Next|Tutorials-4:-Gene-Set-Analyses]]*
+
 After you have doing a whole genome analysis you will need to correct for multiple testing. Correcting for multiple testing is a sensible issue and large body of literature is devoted to that. We will not attempt to go any close to detailed explanation of it. 
 Go to our Tutorial on multiple testing correction for more information.
 We will show you how to use one of our utility scripts to obtain Local False Discovery Rates for the gene p-values which can be used to correct for multiple testing. 
@@ -50,3 +52,5 @@ galwey_locfdr: LFDR value for the galwey gene p-values
 
 By now you have whole genome gene-based p-values and a multiple testing correction.
 Your are ready to run some pathway and network analyses.
+
+*[[Home|Home]]  |  [[Previous|Tutorials-2:-Running-FORGE]]  |  [[Next|Tutorials-4:-Gene-Set-Analyses]]*
