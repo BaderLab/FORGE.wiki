@@ -18,6 +18,7 @@ If you wish to contact us regarding bugs, enquiries on how to use it, perform de
 * [[Tutorial 3|Tutorials-3:-Correction-for-multiple-testing]] Applying Correction for Multiple Testing to select a set of interesting genes after a whole-genome analysis
 * [[Tutorial 4|Tutorials-4:-Gene-Set-Analyses]] Perform a simple Gene-Set Analysis to identify biological processes associated with your phenotype of interest
 * [[Tutorial 5|Tutorials-5:-Network-analyses]] Perform a Network Analysis to reveal regions of the interaction enriched on association signalsBullet list item
+* [[Tutorial 6|Tutorials-6:-Sample-Level-Score-Analyses]] Sample Score Method: assessing shared genetic effects between two samples.
 
 === Check our downloads page for link to the software and additional utility files provided
 * To download the FORGE software and and example files from the GIT website click here.
