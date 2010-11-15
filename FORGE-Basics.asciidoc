@@ -8,3 +8,6 @@ Overall, FORGE provides asymptotic p-values that accurate and feasible to calcul
 We have extensible use FORGE in pathway or network analyses and found very useful. Please check our reference web page to for new publications using FORGE. 
 In this web page we provide tutorial to install and run FORGE and additional tutorials to perform pathway and network analysis with FORGE GWAS results.
 We have also set up the ForgeWeb server to run FORGE GWAS analysis. You only need to upload your GWAS results and we will send you the gene p-values by e-mail. Check the [[ForgeWeb server|https://compbio.brc.iop.kcl.ac.uk:8443/forgeweb]].
+
+
+*[[Home|Home]]  [[Next|Tutorials-1:-Make-snp-to-gene-mapping]]*
