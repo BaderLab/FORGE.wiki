@@ -9,7 +9,7 @@ The R script has 3 options: filein, fileout and header. You must provide the opt
  
 To run the script type
 
- $  R --no-save --slave filein=my_whole_genome_output.txt fileout=my_new_file_with_LFDR_values.txt < Calculate_add_LFDR_values.R
+ $ R --no-save --slave filein=my_whole_genome_output.txt fileout=my_new_file_with_LFDR_values.txt < Calculate_add_LFDR_values.R
 ARGUMENT 'filein=my_whole_genome_output.txt' __ignored__
 ARGUMENT 'fileout=my_new_file_with_LFDR_values.txt' __ignored__
 [1] "/Library/Frameworks/R.framework/Resources/bin/exec/i386/R"
