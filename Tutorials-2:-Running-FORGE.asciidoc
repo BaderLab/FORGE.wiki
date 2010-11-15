@@ -1,3 +1,5 @@
+*[[Home|Home]]  [[Previous|Tutorials-2:-Running-FORGE]] [[Next|Tutorials-3:-Correction-for-multiple-testing]]*
+
 The first step is to make sure you have all files needed. The basic files are the FORGE Perl script, the snp-to-gene annotation and the SNP association p-values (see flow chart on the right). The first two are available at the Downloads page and you should provide the SNP association file.
 To get you started we distribute some example files, which we will use on this tutorial.
 
@@ -210,3 +212,5 @@ If you run a whole genome analysis this will take while longer. If you use study
 After you have doing a whole genome analysis you will need to correct for multiple testing. Correcting for multiple testing is a sensible issue and large body of literature is devoted to that. We will not attempt to go any close to detailed explanation of it. 
 Go to our Tutorial on multiple testing correction for more information.
 If you prefer you can run a whole genome analysis now but while it runs check out out tutorials on System Biology Oriented approaches: network and pathway analysis.
+
+*[[Home|Home]]  [[Previous|Tutorials-2:-Running-FORGE]] [[Next|Tutorials-3:-Correction-for-multiple-testing]]*
