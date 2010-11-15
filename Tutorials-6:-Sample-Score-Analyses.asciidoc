@@ -1,0 +1,27 @@
+*[[Home|Home]]  |  [[Previous|Tutorials-5:-Network-analyses]]*
+
+Sample Score analysis is an extension of FORGE which allows to score a sample or individual based on its genotypes over a genomic region.
+The analysis is performed for each individual in a data set and applies to FORGE method using as weights the number of risk alleles that each person has on the SNP.
+The weighted version of Fisher's method to combine p-values is 
+
+\[ M_{F}=\; \sum_{i}^{m}{w_{i}\left\{ -2\cdot \ln \left( p_{i} \right) \right\}} \]
+
+where _M~F~_ approximates a chi-square test with 2*_m_ degrees of freedom. The modify Fisher's method that account for the correlation among the test statistics redefines the degrees of freedom (_v_) as 
+
+\[ \upsilon =\frac{8}{var\left( M_{F} \right)}  \]
+
+with _var(M~F~)_ equal to
+
+\[ var\left( M_{F} \right)=\; 4\sum_{i\; =\; 1}^{m}{w^{2}\; +\; \sum_{i\; =1}^{m}{\sum_{j\; \neq \; i\; =\; 1}^{m}{w_{i}w_{j}\left( 3.25p_{ij}\; +\; 0.75p_{ij}^{2} \right)}}} \] 
+
+On a normal FORGE GWAS analysis the weights are set equal to all SNPs and then smooth using the correlation among the SNPs. The usual weights are 
+
+\[ w_{i}=\; \frac{\sum_{i}^{m}{w_{i}\; \cdot \; p_{ij}}}{m} \]
+
+This is the mean weights weighted by the correlation between the SNP i and j. In this way to very correlated SNPs will have similar weights, reflecting our prior believe that they carry similar information. 
+In the sample level analysis we wish to derive a score for each sample that reflect the amount of risk alleles or _genetic risk_ that carries over the gene or region. For this we introduce *G*, the vector of _m_ genotypes of a sample over a region. Before applying the LD smoothing to the weights we multiply the each genotype by the corresponding weight.
+
+\[ W*=\; G\; \cdot \; \mbox{E}\; \cdot \; P\; \cdot \; W \]
+
+
+
