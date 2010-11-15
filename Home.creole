@@ -6,7 +6,7 @@ If you are interesting in learning how to use FORGE please refer to out Tutorial
 Check out our paper for more detail, click here.
 
 We provide a series of tutorials to guide in each step of the analysis
-* Tutorial 0 The basic of FORGE and its motivation
+* [[Tutorial 0|https://github.com/inti/FORGE/wiki/FORGE-Basics]] The basic of FORGE and its motivation
 * Tutorial 1 Learn How to make a brand new SNP to Gene annotation file using the Ensembl Database Human Genome Annotation.
 * Tutorial 2 Running a FORGE GWAS analysis.
 * Tutorial 3 Applying Correction for Multiple Testing to select a set of interesting genes after a whole-genome analysis
