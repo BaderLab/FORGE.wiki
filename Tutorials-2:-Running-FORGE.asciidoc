@@ -8,10 +8,205 @@ Download the FORGE folder, uncompress it and go into the folder. On the command 
 
 Start by check the files on the folder
 
-$ ls -1
-CHANGE_LOG.txt
-README.txt
-affy_to_rsID.tab
-doc.txt
-example
-forge.pl
+ $ ls -1
+ CHANGE_LOG.txt
+ README.txt
+ affy_to_rsID.tab
+ doc.txt
+ example
+ forge.pl
+
+An explanation of the files is on the doc.txt, the README.txt will have some instructions for running as well as interpreting the output.
+To get a list of available options type
+
+ $ perl forge.pl -h  
+ Usage:
+    script [options]
+            -h, --help              print help message
+            -m, --man               print complete documentation
+            -report                 how often to report advance
+            -verbose, -v            useful for debugging                                
+            -ped                    Genotype file in PLINK PED format
+            -map                    SNP info file in PLINK MAP format
+            -bfile                  Files in PLINK binary format, corresping file with extension *.bed, *.bim and *.fam. 
+            -out, -o                Name of the output file
+            -assoc, -a              SNP association file, columns header is necessary and at leat columns with SNP and P names must be present
+            -gene_list, -g          Only analyse genes on the file provided
+            -genes                  Provide some gene name in command line, only these genes will be analyzed
+            -all_genes              Analyze all genes in the snp-to-gene mapping file
+            -chr                    Anlyze a specific chromosome  
+            -snpmap, -m             Snp-to-gene mapping file
+            -correlation, -cor      SNP-SNP correlation file
+            -affy_to_rsid           Affy id to rs id mapping file
+            -lambda                 lambda value to correct SNP statistics, if genomic control is used
+            -print_cor              print out SNP-SNP correlations
+            -pearson_genotypes      Calculate SNP-SNP correlation with a pearson correlation for categorical variables
+            -distance, -d           Max SNP-to-gene distance allowed (in kb)
+            -sample_score           Generate sample level score (it requieres sample level genotypes)
+
+Obtain a more detailed description by typing 
+
+ $ perl forge.pl -man
+    Usage:
+    script [options]
+            -h, --help              print help message
+            -m, --man               print complete documentation
+            -report                 how often to report advance
+            -verbose, -v            useful for debugging                                
+            -ped                    Genotype file in PLINK PED format
+            -map                    SNP info file in PLINK MAP format
+            -bfile                  Files in PLINK binary format, corresping file with extension *.bed, *.bim and *.fam. 
+            -out, -o                Name of the output file
+            -assoc, -a              SNP association file, columns header is necessary and at leat columns with SNP and P names must be present
+            -gene_list, -g          Only analyse genes on the file provided
+            -genes                  Provide some gene name in command line, only these genes will be analyzed
+            -all_genes              Analyze all genes in the snp-to-gene mapping file
+            -chr                    Anlyze a specific chromosome  
+            -snpmap, -m             Snp-to-gene mapping file
+            -correlation, -cor      SNP-SNP correlation file
+            -affy_to_rsid           Affy id to rs id mapping file
+            -lambda                 lambda value to correct SNP statistics, if genomic control is used
+            -print_cor              print out SNP-SNP correlations
+            -pearson_genotypes      Calculate SNP-SNP correlation with a pearson correlation for categorical variables
+            -distance, -d           Max SNP-to-gene distance allowed (in kb)
+            -sample_score           Generate sample level score (it requieres sample level genotypes)
+    Options:
+    -help   Print help message
+    -man    print complete documentation
+    -report how often to report advance. Provide an integer X and the
+            program will report adnvance after X networks are analyzed.
+    -verbose, -v
+            useful for debugging
+    -ped    Genotype file in PLINK PED format. See
+            http://pngu.mgh.harvard.edu/~purcell/plink/data.shtml for
+            details on data format
+    -map    SNP info file in PLINK MAP format
+    -bfile  Files in PLINK binary format, corresping file with extension
+            *.bed, *.bim and *.fam.
+    -out, -o
+            Name of the output file. Output file will be tab separated with
+            the following columns: Ensembl_ID,Hugo
+            id,gene_type,chromosome,start,end,min p-value in the gene, Sidak
+            corrected minimum p-value, FORGE p-value, FORGE chi-square,
+            FORGE degrees of freedom, Eigen value ratio method gene p-value,
+            EVR chi-square, EVR degrees freedom, number of snps in gene,
+            number effective tests(Gao et al;PDMID:19434714) An example
+            would look like:ENSG00000162594 IL23R protein_coding 1 67632083
+            67725662 3.491e-02 4.132e-01 2.128e-01 8.42305 6.04941 1.119e-01
+            28.17326 10.116917 15
+    -assoc, -a
+            SNP association file, columns header is necessary and at leat
+            columns with SNP and P names must be present.
+    -gene_list, -g
+            Only analyse genes on the file provided. Ids must match either
+            Ensembl Ids or Hugo ids present in the SNP-to-gene mapping file
+    -genes  Provide some gene name in command line, only these genes will be
+            analyzed. Use like -genes IL23R
+    -all_genes
+            Analyze all genes in the snp-to-gene mapping file
+    -chr    Anlyze a specific chromosome, Chromosome code must match that of
+            the SNP-to-gene mapping file
+    -snpmap, -m
+            SNP-to-gene mapping file. Format is tab separated with
+            fields:chromosome,start,end,Ensembl id, hugo id, description,
+            SNP1, SNP2, ..., SNPN. Each SNP has 4 fields separated by
+            colons: id,position,alleles and strand. This may look
+            overcomplicated but allows to map any kind of variation and
+            store its information without having to use additional files. An
+            example look like:
+            1 67632083 67725662 ENSG00000162594 IL23R KNOWN protein_coding
+            Interleukin-23 receptor Precursor (IL-23R)
+            [Source:UniProtKB/Swiss-Prot;Acc:Q5VWK5]
+            rs7538938:67132262:T/C:1 rs72669476:67132582:C/T:1
+            rs72019237:67132863:C/-:1 rs61197134:67132871:C/-:1
+            rs11208941:67133111:T/C:1
+    -correlation, -cor
+            SNP-SNP correlation file. Space separated file with 3 columns,
+            first 2 the SNP ids the the 3th the correlation between them.
+            Like:
+            rs6660226 rs11209018 0.089
+    -affy_to_rsid
+            Affy id to rs id mapping file. Tab separated file, looks like:
+            SNP_A-8389091 rs7593668
+    -lambda lambda value to correct SNP statistics, if genomic control is
+            used
+    -print_cor
+            print out SNP-SNP correlations
+    -pearson_genotypes
+            Calculate SNP-SNP correlation with a pearson correlation for
+            categorical variables as described on S. Wellek, A. Ziegler, Hum
+            Hered 67, 128 (2009).
+    -distance, -d
+            Max SNP-to-gene distance allowed (in kb)
+    -sample_score
+            Generate a gene-score for each gene. This method make use of the
+            FORGE method but uses information from risk alleles count and
+            their odd-ratios as weights for each SNP. The calculation is
+            repeated on each sample, generating one gene-score for each
+            sample. Because the p-values used are the same for all samples
+            this score carries information about the combination of risk
+            alleles and their odd-ratios. However, it is different from
+            using simply the count of risk alleles because it account for
+            the LD between the SNPs. This method is still under development
+            and the documentation will be completed later.
+
+OK, so that you are familiar with the options lets run it!
+To run FORGE with the example files do
+
+ $ perl forge.pl -bfile example/example --a example/example.assoc -genes IL23R -m example/example.snpmap -out my_output.txt 
+Mon Aug 30 20:10:06 2010	FORGE version [ 0.93 ]
+Mon Aug 30 20:10:06 2010	LOG file will be written to [ my_output.txt.log ]
+Mon Aug 30 20:10:06 2010	Max SNP-to-gene distance allowed [ 20 ] kb
+Mon Aug 30 20:10:06 2010	Read Gene List command line [ IL23R  ]
+Mon Aug 30 20:10:06 2010	Reading association file: [ example/example.assoc ]
+Mon Aug 30 20:10:06 2010	[ 19 ] SNPs with association data
+Mon Aug 30 20:10:06 2010	Reading SNPs info from [ example/example.bim ]
+Mon Aug 30 20:10:06 2010	[ 20 ] SNPs on BED file
+Mon Aug 30 20:10:06 2010	Reading samples info from [ example/example.fam ]
+Mon Aug 30 20:10:06 2010	[ 4806 ] samples read
+Mon Aug 30 20:10:06 2010	Reading gene to SNP mapping file from [ example/example.snpmap ]
+Mon Aug 30 20:10:06 2010	  '->[ 1 ] Genes will be analyzed
+Mon Aug 30 20:10:06 2010	  '->[ 17 ] SNPs mapped to Genes and with association results will be analyzed
+Mon Aug 30 20:10:06 2010	Output file will be written to [ my_output.txt ]
+Mon Aug 30 20:10:06 2010	Starting to Calculate gene p-values
+Mon Aug 30 20:10:06 2010	Reading genotypes from [ example/example.bed ]
+Mon Aug 30 20:10:06 2010	Binary file is on SNP-major format
+Mon Aug 30 20:10:10 2010	Well Done!!
+
+The example files only have genotypes for the IL23R gene so we explicitly restrict the analysis that gene with the option -genes IL23R. 
+Here we have run FORGE with a binary file but it is possible to do it with PED and MAP files, for example:
+
+ $ perl forge.pl -ped example/example.ped -map example/example.map --a example/example.assoc -genes IL23R -m example/example.snpmap -out my_output.txt 
+Mon Aug 30 20:10:48 2010	FORGE version [ 0.93 ]
+Mon Aug 30 20:10:48 2010	LOG file will be written to [ my_output.txt.log ]
+Mon Aug 30 20:10:48 2010	Max SNP-to-gene distance allowed [ 20 ] kb
+Mon Aug 30 20:10:48 2010	Read Gene List command line [ IL23R  ]
+Mon Aug 30 20:10:48 2010	Reading association file: [ example/example.assoc ]
+Mon Aug 30 20:10:48 2010	[ 19 ] SNPs with association data
+Mon Aug 30 20:10:48 2010	Reading SNPs info from [ example/example.map ]
+Mon Aug 30 20:10:48 2010	  '->[ 20 ] SNPs on PED file
+Mon Aug 30 20:10:48 2010	Reading Genotypes from [ example/example.ped ]
+Mon Aug 30 20:10:49 2010	  '-> [ 4806 ] samples
+Mon Aug 30 20:10:49 2010	  '-> [ 20 ] SNPs
+Mon Aug 30 20:10:49 2010	Reading gene to SNP mapping file from [ example/example.snpmap ]
+Mon Aug 30 20:10:49 2010	  '->[ 1 ] Genes will be analyzed
+Mon Aug 30 20:10:49 2010	  '->[ 17 ] SNPs mapped to Genes and with association results will be analyzed
+Mon Aug 30 20:10:49 2010	Output file will be written to [ my_output.txt ]
+Mon Aug 30 20:10:49 2010	Starting to Calculate gene p-values
+Mon Aug 30 20:10:53 2010	Well Done!!
+
+OK so lets look at the output file, my_output.txt
+
+ $ cat my_output.txt 
+Ensembl_ID	Hugo_id	gene_type	chromosome	start	end	min_p	min_p_SIDAK	FORGE	FORGE_chi-square	FORGE_df	n_snps	n_effective_tests
+ENSG00000162594	IL23R	protein_coding	1	67632083	67725662	3.491e-02	4.132e-01	2.128e-01	8.42305	6.04941	17	 15
+
+In the manual there is description of the columns. The columns 9th if the FORGE p-value, 8th The Sidak correction on the minimum p-value per gene, columns 12th is the EVR gene p-value.
+
+NOTE: Some times the p-values can be be equal to 0 due to lack of precision because Perl works with single precision at least you recompile it with double. A software like R will allow you to get around it and we provide the chi-square a degrees of freedom of the test for that.
+
+If you run a whole genome analysis this will take while longer. If you use study samples genotypes it may take about a day. However, we found that it is possible to get accurate gene p-values by using the HapMap project samples genotypes, which will only take a couple of hours. Follow this link for some evidence for this.
+
+After you have doing a whole genome analysis you will need to correct for multiple testing. Correcting for multiple testing is a sensible issue and large body of literature is devoted to that. We will not attempt to go any close to detailed explanation of it. 
+Go to our Tutorial on multiple testing correction for more information.
+If you prefer you can run a whole genome analysis now but while it runs check out out tutorials on System Biology Oriented approaches: network and pathway analysis.
