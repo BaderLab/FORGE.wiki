@@ -10,12 +10,12 @@ It allows user to run easily and without hassle a FORGE GWAS analysis. You will 
 Find the web server in here [[https://compbio.brc.iop.kcl.ac.uk:8443/forgeweb]]
 
 ### We provide a series of tutorials to guide in each step of the analysis
-* [[Tutorial 0|https://github.com/inti/FORGE/wiki/FORGE-Basics]] The basic of FORGE and its motivation
-* Tutorial 1 Learn How to make a brand new SNP to Gene annotation file using the Ensembl Database Human Genome Annotation.
-* Tutorial 2 Running a FORGE GWAS analysis.
-* Tutorial 3 Applying Correction for Multiple Testing to select a set of interesting genes after a whole-genome analysis
-* Tutorial 4 Perform a simple Gene-Set Analysis to identify biological processes associated with your phenotype of interest
-* Tutorial 5 Perform a Network Analysis to reveal regions of the interaction enriched on association signalsBullet list item
+* [[Tutorial 0|FORGE-Basics]] The basic of FORGE and its motivation
+* [[Tutorial 1|Tutorials-1:-Make-snp-to-gene-mapping]] Learn How to make a brand new SNP to Gene annotation file using the Ensembl Database Human Genome Annotation.
+* [[Tutorial 2|Tutorials-2:-Running-FORGE]] Running a FORGE GWAS analysis.
+* [[Tutorial 3|Tutorials-3:-Correction-for-multiple-testing]] Applying Correction for Multiple Testing to select a set of interesting genes after a whole-genome analysis
+* [[Tutorial 4|Tutorials-4:-Gene-Set-Analyses]] Perform a simple Gene-Set Analysis to identify biological processes associated with your phenotype of interest
+* [[Tutorial 5|Tutorials-5:-Network-analyses]] Perform a Network Analysis to reveal regions of the interaction enriched on association signalsBullet list item
 
 ### Check our downloads page for link to the software and additional utility files provided
 * To download the FORGE software and and example files from the GIT website click here.
