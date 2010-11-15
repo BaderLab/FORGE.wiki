@@ -3,9 +3,8 @@ To get you started we distribute some example files, which we will use on this t
 
 Download the FORGE folder, uncompress it and go into the folder. On the command line:
 
-`$ unzip FORGE.zip`
-
-`$ cd FORGE`
+$ unzip FORGE.zip
+$ cd FORGE`
 
 Start by check the files on the folder
 `$ ls -1 `
