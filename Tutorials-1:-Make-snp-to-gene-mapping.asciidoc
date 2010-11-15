@@ -1,4 +1,4 @@
-*[[Home|Home]]  |  [[Previous|Tutorials-1:-Make-snp-to-gene-mapping]]  |  [[Next|Tutorials-2:-Running-FORGE]]*
+*[[Home|Home]]  |  [[Previous|FORGE-Basics]]  |  [[Next|Tutorials-2:-Running-FORGE]]*
 
 In order to make a new SNP-to-gene annotation file we provide the snp_2_geneAnnot.pl script, available from the Downloads page. The script requires the Ensembl Perl API (Rios et al., 2010) installed in your system. Please check the Ensembl documentation website for reference on how to install it.
 After you have install the Ensembl API the script will simply run by typing
@@ -16,4 +16,4 @@ The current version is not particularly fast but as this annotation is not done 
 Next release will include and option to make the annotation for specific subsets of variantions, e.g., insertions, CNVs, SNP, or specific genotyping platforms or SNP sets, e.g., Illumina or Affymetrix Chips and HapMap or 1000 Genomes Project genotyped variants.
 
 
-*[[Home|Home]]  |  [[Previous|Tutorials-1:-Make-snp-to-gene-mapping]]  |  [[Next|Tutorials-2:-Running-FORGE]]*
+*[[Home|Home]]  |  [[Previous|FORGE-Basics]]  |  [[Next|Tutorials-2:-Running-FORGE]]*
