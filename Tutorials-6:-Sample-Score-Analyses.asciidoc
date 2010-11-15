@@ -24,4 +24,4 @@ In the sample level analysis we wish to derive a score for each sample that refl
 \[ W*=\; G\; \cdot \; \mbox{E}\; \cdot \; P\; \cdot \; W \]
 
 
-
+foo
