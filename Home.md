@@ -33,3 +33,23 @@ Check out our paper for more detail, click here.
 * Calculate_add_LFDR_values.R for the R script to add Local FDR values to the FORGE output. See the section on our Running FORGE tutorial for instructions  
 
 ### If you whish to know more details about the methods check out our papers and the references.
+
+####* FORGE
+* Inti Pedroso, Michael R. Barnes, Anbarasu Lourdusamy, Ammar Al-Chalabi, Gerome Breen. FORGE: a multivariate genetic association method that allows fast and accurate calculation of gene-wide p-values from Genome-Wide Association Studies. (submitted)
+
+####* Gene-Set and Network Analyses
+* Pedroso I: Gaining a pathway insight into genetic association data. Edited by Breen G, Barnes MR. Clifton N.J., USA, Humana Press, 2010, pp 373–382
+* Pedroso I, Breen G: Gene Set Analysis and Network Analysis for Genome-Wide Association Studies. Edited by Al-Chalabi A, Almasy L. Cold Spring Harbor Laboratory Press, 2009, 
+* Kim SY, Volsky DJ. PAGE: parametric analysis of gene set enrichment. BMC Bioinformatics. 2005;6:144. 
+    Ideker T, Ozier O, Schwikowski B, Siegel AF: Discovering regulatory and signalling circuits in molecular interaction networks. Bioinformatics 2002, 18 Suppl 1(S233-40).
+
+####* Data Bases
+* Human Protein Reference Dabatase: [[Website|www.hprd.org]]
+  * Keshava et al: Human Protein Reference Database--2009 update. Nucleic Acids Res 2009;37:D767–72
+* Ensembl API: [[Website|http://www.ensembl.org/info/docs/api/index.html]]
+  * Rios D, McLaren WM, Chen Y, Birney E, Stabenau A, Flicek P, Cunningham F: A database and API for variation, dense genotyping and resequencing data. BMC Bioinformatics 2010, 11(1):238.
+
+####* Multiple Testing Correction
+* Efron B: Large-scale simultaneous hypothesis testing: the choice of a null hypothesis. J Am Stat Assoc 2004, 99(465):96-105.
+* Efron B: Correlation and large-scale simultaneous significance testing. J Am Stat Assoc 2007, 102(477):93-103.
+
