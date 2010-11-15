@@ -15,10 +15,10 @@ Check out our paper for more detail, click here.
 
 ## Check our downloads page for link to the software and additional utility files provided
 * To download the FORGE software and and example files from the GIT website click here.
-      * If you have GIT installed in your system and which to obtain the most updated version of the code, do:
+   - If you have GIT installed in your system and which to obtain the most updated version of the code, do:
 `$ git clone  git://github.com/inti/FORGE.git master`
 
-      * To update the code, go the the same directory and do
+   - To update the code, go the the same directory and do
 `$ git pull`
 
 * Download the SNP-to-Gene mapping based on the Ensembl human genome annotation:
