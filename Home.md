@@ -5,6 +5,10 @@ FORGE is tool to perform gene based Genome-Wide Association Studies. It allows t
 If you are interesting in learning how to use FORGE please refer to out Tutorial section, if you know how to use it then go straight to the Downloads page.
 Check out our paper for more detail, click here.
 
+###The FORGE Web Server 
+It allows user to run easily and without hassle a FORGE GWAS analysis. You will need to upload a file with SNPs and p-values, the analysis will run in our server and the results will get to you by e-mail.
+Find the web server in here [[https://compbio.brc.iop.kcl.ac.uk:8443/forgeweb]]
+
 ### We provide a series of tutorials to guide in each step of the analysis
 * [[Tutorial 0|https://github.com/inti/FORGE/wiki/FORGE-Basics]] The basic of FORGE and its motivation
 * Tutorial 1 Learn How to make a brand new SNP to Gene annotation file using the Ensembl Database Human Genome Annotation.
@@ -44,7 +48,7 @@ Check out our paper for more detail, click here.
     Ideker T, Ozier O, Schwikowski B, Siegel AF: Discovering regulatory and signalling circuits in molecular interaction networks. Bioinformatics 2002, 18 Suppl 1(S233-40).
 
 ####* Data Bases
-* Human Protein Reference Dabatase: [[Website|www.hprd.org]]
+* Human Protein Reference Dabatase: [[Website|http://www.hprd.org]]
   * Keshava et al: Human Protein Reference Database--2009 update. Nucleic Acids Res 2009;37:D767–72
 * Ensembl API: [[Website|http://www.ensembl.org/info/docs/api/index.html]]
   * Rios D, McLaren WM, Chen Y, Birney E, Stabenau A, Flicek P, Cunningham F: A database and API for variation, dense genotyping and resequencing data. BMC Bioinformatics 2010, 11(1):238.
