@@ -1,3 +1,5 @@
+*[[Home|Home]]  [[Next|Tutorials-1:-Make-snp-to-gene-mapping]]*
+
 Genome-Wide Association Studies (GWAS) have proven to be a powerful tool to shed light on the genetic basis of many human traits. See the [[GWAS Catalogue|www.genome.gov/26525384]] for an updated collection of GWAS results. 
 Traditional GWAS analysis undergoes the analysis of each genetic variant individually, which can involve several millions of univariate tests. Is has become more clear that many studies are unpowered to detect at the genome wide significant level low effect sizes and that many of these weak effect may underlie common disorders.
 Aiming to enhance power of GWAS we have developed FORGE. FORGE allows to combine all associations signals in a genomic regions, e.g. a gene or biological pathway. Interestingly we have found that this approach improves the power of GWAS to find true disease genes, meaning those that are confirmed by replication in larger studies. We also found that FORGE provides similar results to those found by haplotypic analysis.
