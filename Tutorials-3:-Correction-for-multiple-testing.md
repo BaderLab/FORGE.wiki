@@ -9,7 +9,7 @@ The R script has 3 options: filein, fileout and header. You must provide the opt
  
 To run the script type
 
-$  R --no-save --slave filein=my_whole_genome_output.txt fileout=my_new_file_with_LFDR_values.txt < Calculate_add_LFDR_values.R
+ $  R --no-save --slave filein=my_whole_genome_output.txt fileout=my_new_file_with_LFDR_values.txt < Calculate_add_LFDR_values.R
 ARGUMENT 'filein=my_whole_genome_output.txt' __ignored__
 ARGUMENT 'fileout=my_new_file_with_LFDR_values.txt' __ignored__
 [1] "/Library/Frameworks/R.framework/Resources/bin/exec/i386/R"
@@ -38,7 +38,7 @@ In locfdr(qnorm(as.numeric(data_galwey), lower.tail = F), plot = 0) :
 
 The fist two lines of the output file my_new_file_with_LFDR_values.txt are
 
-$ head my_new_file_with_LFDR_values.txt
+ $ head my_new_file_with_LFDR_values.txt
 V1	V2	V3	V4	V5	V6	V7	V8	V9	V10	V11	V12	V13	V14	V15	V16	new_sidak	FORGE_locfdr	sidak_locfdr	galwey_locfdr
 ENSG00000233547	AL158212.1	processed_transcript	10	114710405	114711634	5.675e-13	6.243e-12	8.62788643266832e-26	139.08583	8.57632	5.53276530304478e-45	253.64921	7.82026	16	11	6.243e-12	4.60742877444518e-22	2.79750261497982e-05	1.06161231147605e-22
 
