@@ -4,7 +4,7 @@ Sample Score analysis is an extension of FORGE which allows to score a sample or
 The analysis is performed for each individual in a data set and applies to FORGE method using as weights the number of risk alleles that each person has on the SNP.
 First the basics, the weighted version of Fisher's method to combine p-values is 
 
-\[ M_{F}=\; \sum_{i}^{m}{w_{i}\left\{ -2\cdot \ln \left( p_{i} \right) \right\}} \]
+\( M_{F}=\; \sum_{i}^{m}{w_{i}\left\{ -2\cdot \ln \left( p_{i} \right) \right\}} \)
 
 where _M~F~_ approximates a chi-square test with 2*_m_ degrees of freedom and _w_ are weights that sum 1. The modify Fisher's method that account for the correlation among the test statistics redefines the degrees of freedom (_v_) as 
 
