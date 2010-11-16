@@ -23,7 +23,7 @@ If you wish to contact us regarding bugs, enquiries on how to use it, perform de
 === Check our downloads page for link to the software and additional utility files provided
 * To download the FORGE software as [[*.tar.gz|https://github.com/inti/FORGE/tarball/master]] or [[*.zip|https://github.com/inti/FORGE/zipball/master]] file. You can also clone the software repository with GIT. Assuming you have GIT installed in you system most updated version of the code by doing:
  
- $ git clone  git://github.com/inti/FORGE.git master
+ $ git clone -b master git://github.com/inti/FORGE.git
 
    - To update the code later go the the same directory and do
 
