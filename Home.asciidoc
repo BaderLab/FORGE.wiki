@@ -46,6 +46,10 @@ Check our [[development branch|https://github.com/inti/FORGE/tree/dev]], downloa
 ==== * FORGE
 * Inti Pedroso, Michael R. Barnes, Anbarasu Lourdusamy, Ammar Al-Chalabi, Gerome Breen. FORGE: a multivariate genetic association method that allows fast and accurate calculation of gene-wide p-values from Genome-Wide Association Studies. (submitted)
 
+==== * Articles using FORGE
+* Furney, S J, Simmons, A, Breen, G, Pedroso, I, Lunnon, K, Proitsi, P, Hodges, A, Powell, J, Wahlund, L-O, Kloszewska, I, Mecocci, P, Soininen, H, Tsolaki, M, Vellas, B, Spenger, C, Lathrop, M, Shen, L, Kim, S, Saykin, A J, Weiner, M W, Lovestone, S on behalf of the Alzheimer's Disease Neuroimaging Initiative and the AddNeuroMed Consortium. Genome-wide association with MRI atrophy measures as a quantitative trait locus for Alzheimer's disease. Mol Psychiatry. 2010 [[Article|http://dx.doi.org/10.1038/mp.2010.123]]
+
+ 
 ==== * Gene-Set and Network Analyses
 * Pedroso I: Gaining a pathway insight into genetic association data. Edited by Breen G, Barnes MR. Clifton N.J., USA, Humana Press, 2010, pp 373–382
 * Pedroso I, Breen G: Gene Set Analysis and Network Analysis for Genome-Wide Association Studies. Edited by Al-Chalabi A, Almasy L. Cold Spring Harbor Laboratory Press, 2009, 
