@@ -1,13 +1,13 @@
 *[[Home|Home]]  |  [[Previous|FORGE-Basics]]  |  [[Next|Tutorials-2:-Running-FORGE]]*
 
-In order to make a new SNP-to-gene annotation file we provide the snp_2_geneAnnot.pl script, available from the Downloads page. The script requires the Ensembl Perl API (Rios et al., 2010) installed in your system. Please check the Ensembl documentation website for reference on how to install it.
-After you have install the Ensembl API the script will simply run by typing
+In order to make a new SNP-to-gene annotation file we provide the snp_2_geneAnnot.pl script, available from the Downloads page. The script requires the Ensembl Perl API (Rios et al., 2010) installed in your system. Please check the Ensembl [[documentation website|http://www.ensembl.org/info/docs/api/index.html]] for information on how to install it.
+After you have install the Ensembl API. Go to the FORGE folder in you computer and type in the shell 
 
- $ perl snp_2_geneAnnot.pl -o my_snp_2_gene_annotation.txt
+ $ perl utilities/snp_2_geneAnnot.pl -o my_snp_2_gene_annotation.txt
 
 Additionally you can specify to perform the annotation on a specific chromosome and how far from a gene’s start and end a genetic variation must be to be annotated to the gene. These two option are set with the options -chr and -window_size, for example
 
- $ perl snp_2_geneAnnot.pl -o my_snp_2_gene_annotation_chr22.txt -chr 22 -window_size 20000
+ $ perl utilities/snp_2_geneAnnot.pl -o my_snp_2_gene_annotation_chr22.txt -chr 22 -window_size 20000
 
 will perform the annotation in chromosome 22 for all genetic variation within 20 kb of the genes’ start and end. If not chromosome or distance is specified all chromosomes, i.e. 1 to 22, X, Y and MT. Pseudo-autosomal regions of sex chromosomes will be annotated twice.
 
