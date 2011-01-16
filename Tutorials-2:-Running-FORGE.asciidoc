@@ -15,13 +15,9 @@ CovMatrix.pm
 GWAS_IO.pm
 GWAS_STATS.pm
 README.txt
-ad_small_gwas.txt
 affy_to_rsID.tab
 example
 forge.pl
-run_example.sh
-run_exampleBD.sh
-run_exampleCD.sh
 utilities
 
 An explanation of the files is on the doc.txt, the README.txt will have some instructions for running as well as interpreting the output.
