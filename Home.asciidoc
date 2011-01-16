@@ -13,6 +13,7 @@ If you wish to contact us regarding bugs, enquiries on how to use it, perform de
 
 === We provide a series of tutorials to guide you in each step of the analyses
 * [[Tutorial 0|FORGE-Basics]] The basic of FORGE and its motivation
+     ** [[Gene-Wide Association Methods|GeneWideStats]] Methods implemented in FORGE
 * [[Tutorial 1|Tutorials-1:-Make-snp-to-gene-mapping]] Learn How to make a brand new SNP to Gene annotation file using the Ensembl Database Human Genome Annotation.
 * [[Tutorial 2|Tutorials-2:-Running-FORGE]] Running a FORGE GWAS analysis.
 * [[Tutorial 3|Tutorials-3:-Correction-for-multiple-testing]] Applying Correction for Multiple Testing to select a set of interesting genes after a whole-genome analysis
@@ -44,7 +45,7 @@ Check our [[development branch|https://github.com/inti/FORGE/tree/dev]], downloa
 === If you whish to know more details about the methods check out our papers and the references.
 
 ==== * FORGE
-* Inti Pedroso, Michael R. Barnes, Anbarasu Lourdusamy, Ammar Al-Chalabi, Gerome Breen. FORGE: a multivariate genetic association method that allows fast and accurate calculation of gene-wide p-values from Genome-Wide Association Studies. (submitted)
+* Inti Pedroso, Michael R. Barnes, Anbarasu Lourdusamy, Ammar Al-Chalabi, Gerome Breen. FORGE: multivariate calculation of gene-wide p-values from Genome-Wide Association Studies. (submitted)
 
 ==== * Articles using FORGE
 * Furney, S J, Simmons, A, Breen, G, Pedroso, I, Lunnon, K, Proitsi, P, Hodges, A, Powell, J, Wahlund, L-O, Kloszewska, I, Mecocci, P, Soininen, H, Tsolaki, M, Vellas, B, Spenger, C, Lathrop, M, Shen, L, Kim, S, Saykin, A J, Weiner, M W, Lovestone, S on behalf of the Alzheimer's Disease Neuroimaging Initiative and the AddNeuroMed Consortium. Genome-wide association with MRI atrophy measures as a quantitative trait locus for Alzheimer's disease. Mol Psychiatry. 2010 [[Article|http://dx.doi.org/10.1038/mp.2010.123]]
