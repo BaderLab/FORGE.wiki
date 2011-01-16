@@ -1,4 +1,4 @@
-*[[Home|Home]]  |  [[Next|GeneWideStats]]*
+*[[Home|Home]]*
 
 Genome-Wide Association Studies (GWAS) have proven to be a powerful tool to shed light on the genetic basis of many human traits. See the [[GWAS Catalogue|www.genome.gov/26525384]] for an updated collection of GWAS results. 
 Traditional GWAS analysis undergoes the analysis of each genetic variant individually, which can involve several millions of univariate tests. Is has become clearer that many studies are unpowered to detect, at genome-wide significant level, low effect sizes and that many of these weak effect may underlie common disorders.
@@ -14,4 +14,4 @@ We have also written tutorials to install and run FORGE and additional tutorials
 
 For those who prefer not to deal with the command line we provide the *ForgeWeb Server*. You only need to upload your GWAS results and we will send you the gene p-values by e-mail. Check the [[ForgeWeb server|https://compbio.brc.iop.kcl.ac.uk:8443/forgeweb]].
 
-*[[Home|Home]]  |  [[Next|Tutorials-1:-Make-snp-to-gene-mapping]]*
+*[[Home|Home]]*
