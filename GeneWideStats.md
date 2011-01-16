@@ -1,3 +1,5 @@
+*[[Home|Home]]  |  [[|FORGE-Basics]] | [[Next|Tutorials-1:-Make-snp-to-gene-mapping]]*
+
 # Gene-Wide Association methods
 Our data consists of m genetic markers (e.g. within a gene or biological pathway) and their p-values obtained from a one sided test of significance. We wish to calculate a single statistics for the group of genetic markers. 
 ## Sidak’s correction on minimum p-value
@@ -40,3 +42,5 @@ which is an approximately distributed chi-square variable with m-1 degrees of fr
 * Kost, J.T. and McDermott, M.P. (2002) Combining dependent p-values. Stat. Probab. Lett. 60, 183-190.
 * Makambi, K. (2003) Weighted inverse chi-square method for correlated significance tests. J. Appl. Stat. 30, 225-234.
 * Sidak. Z. (1971) On probabilities of rectangles in multivariate Student distributions: their dependence on correlations. Ann. Math. Statist. 42, 169-175.
+
+*[[Home|Home]]  |  [[|FORGE-Basics]] | [[Next|Tutorials-1:-Make-snp-to-gene-mapping]]*
