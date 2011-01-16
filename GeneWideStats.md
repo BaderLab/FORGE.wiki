@@ -34,9 +34,9 @@ In calculating \( \tau ^{2} \) one would normally use Cochran's heterogeneity st
 which is an approximately distributed chi-square variable with m-1 degrees of freedom (Huedo-Medina et al., 2006). To account for the correlation among the genetic markers\( \tau ^{2} \) is calculated using Q’, which is Q re-scaled into a chi-square variable with m-1 degrees of freedom. This is achieved by calculating Q’s tail probability using the method described in 2.1 and then Q’ is the probability’s chi-square value from a chi-square distribution with m-1 degrees of freedom. 
 
 ## REFERENCES
-Brown, M.B. (1975) A method for combining non-independent, one-sided tests of significance. Biometrics. 31, 987-992.
-Gao, X. et al. (2008) A multiple testing correction method for genetic association studies using correlated single nucleotide polymorphisms. Genet. Epidemiol. 32, 361-369.
-Huedo-Medina, T.B. et al. (2006) Assessing heterogeneity in meta-analysis: Q statistic or I2 index? Psychol Methods. 11, 193-206.
-Kost, J.T. and McDermott, M.P. (2002) Combining dependent p-values. Stat. Probab. Lett. 60, 183-190.
-Makambi, K. (2003) Weighted inverse chi-square method for correlated significance tests. J. Appl. Stat. 30, 225-234.
-Sidak. Z. (1971) On probabilities of rectangles in multivariate Student distributions: their dependence on correlations. Ann. Math. Statist. 42, 169-175.
+* Brown, M.B. (1975) A method for combining non-independent, one-sided tests of significance. Biometrics. 31, 987-992.
+* Gao, X. et al. (2008) A multiple testing correction method for genetic association studies using correlated single nucleotide polymorphisms. Genet. Epidemiol. 32, 361-369.
+* Huedo-Medina, T.B. et al. (2006) Assessing heterogeneity in meta-analysis: Q statistic or I2 index? Psychol Methods. 11, 193-206.
+* Kost, J.T. and McDermott, M.P. (2002) Combining dependent p-values. Stat. Probab. Lett. 60, 183-190.
+* Makambi, K. (2003) Weighted inverse chi-square method for correlated significance tests. J. Appl. Stat. 30, 225-234.
+* Sidak. Z. (1971) On probabilities of rectangles in multivariate Student distributions: their dependence on correlations. Ann. Math. Statist. 42, 169-175.
