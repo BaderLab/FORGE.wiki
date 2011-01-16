@@ -30,12 +30,10 @@ To get a list of available options type
  $ perl forge.pl -h  
  Usage:
     script [options]
-
             -h, --help              print help message
             -m, --man               print complete documentation
             -report                 how often to report advance
             -verbose, -v            useful for debugging
-
             Input Files:
             -ped                    Genotype file in PLINK PED format
             -map                    SNP info file in PLINK MAP format
@@ -44,11 +42,9 @@ To get a list of available options type
             -snpmap, -m             Snp-to-gene mapping file
             -affy_to_rsid           Affy id to rs id mapping file
             -gmt                    Gene-set definition file
-
             Output Files:
             -out, -o                Name of the output file
             -print_cor              print out SNP-SNP correlations
-
             Analsis modifiers:
             -gene_list, -g          Only analyse genes on the file provided
             -genes                  Provide some gene name in command line, only these genes will be analyzed
@@ -64,7 +60,6 @@ To get a list of available options type
             -gc_correction          Determine the lamda for the genomic control correction from the input p-values
             -gmt_min_size           Min number of genes in gene-sets to be analysed. default = 2
             -gmt_max_size           Max number of genes in gene-sets to be analysed. default = 999999999
-
             Weigthing
             -weights, -w            File with SNP weights
             -w_header               Indicate if the SNP weight file has a header.
@@ -79,7 +74,6 @@ Obtain a more detailed description by typing
             -m, --man               print complete documentation
             -report                 how often to report advance
             -verbose, -v            useful for debugging
-
             Input Files:
             -ped                    Genotype file in PLINK PED format
             -map                    SNP info file in PLINK MAP format
@@ -88,11 +82,9 @@ Obtain a more detailed description by typing
             -snpmap, -m             Snp-to-gene mapping file
             -affy_to_rsid           Affy id to rs id mapping file
             -gmt                    Gene-set definition file
-
             Output Files:
             -out, -o                Name of the output file
             -print_cor              print out SNP-SNP correlations
-
             Analsis modifiers:
             -gene_list, -g          Only analyse genes on the file provided
             -genes                  Provide some gene name in command line, only these genes will be analyzed
@@ -108,36 +100,26 @@ Obtain a more detailed description by typing
             -gc_correction          Determine the lamda for the genomic control correction from the input p-values
             -gmt_min_size           Min number of genes in gene-sets to be analysed. default = 2
             -gmt_max_size           Max number of genes in gene-sets to be analysed. default = 999999999
-
             Weigthing
             -weights, -w            File with SNP weights
             -w_header               Indicate if the SNP weight file has a header.
             -weight_by_maf, -w_maf  Weight each SNP its the minor allele frequency (MAF). The actual weight is 1/MAF.
-
 Options:
     -help   Print help message
-
     -man    print complete documentation
-
     -report How often to report advance. Provide an integer X and the
             program will report adnvance after X genes are analyzed.
-
     -verbose, -v
             useful for debugging
-
     -ped    Genotype file in PLINK PED format. See
             http://pngu.mgh.harvard.edu/~purcell/plink/data.shtml for
             details on data format
-
     -map    SNP info file in PLINK MAP format
-
     -bfile  Files in PLINK binary format, with extension *.bed, *.bim and
             *.fam.
-
     -assoc, -a
             SNP association file, columns header is necessary and at leat
             columns with SNP and P names must be present.
-
     -snpmap, -m
             SNP-to-gene mapping file. Format is tab separated with
             fields:chromosome,start,end,Ensembl id, hugo id, description,
@@ -146,21 +128,17 @@ Options:
             overcomplicated but allows to map any kind of variation and
             store its information without having to use additional files. An
             example look like:
-
             1 67632083 67725662 ENSG00000162594 IL23R KNOWN protein_coding
             Interleukin-23 receptor Precursor (IL-23R)
             [Source:UniProtKB/Swiss-Prot;Acc:Q5VWK5]
             rs7538938:67132262:T/C:1 rs72669476:67132582:C/T:1
             rs72019237:67132863:C/-:1 rs61197134:67132871:C/-:1
             rs11208941:67133111:T/C:1
-
     -affy_to_rsid
             Affy id to rs id mapping file. Tab separated file, looks like:
             SNP_A-8389091 rs7593668
-
     -gmt    Gene-set definition file. Format is (tab separated) NAME
             Description GENE1 GENE2 GENEN
-
     -out, -o
             Name of the output file. Output file will be tab separated with
             the following columns: Ensembl_ID,Hugo
@@ -172,63 +150,46 @@ Options:
             would look like:ENSG00000162594 IL23R protein_coding 1 67632083
             67725662 3.491e-02 4.132e-01 2.128e-01 8.42305 6.04941 1.119e-01
             28.17326 10.116917 15
-
     -print_cor
             print out SNP-SNP correlations
-
     -gene_list, -g
             Only analyse genes on the file provided. Ids must match either
             Ensembl Ids or Hugo ids present in the SNP-to-gene mapping file
-
     -genes  Provide some gene name in command line, only these genes will be
             analyzed. Use like -genes IL23R
-
     -all_genes
             Analyze all genes in the snp-to-gene mapping file
-
     -chr    Anlyze a specific chromosome, Chromosome code must match that of
             the SNP-to-gene mapping file
-
     -gene_type, -type
             Only analyses genes of this type, e.g. protein_coding
-
     -exclude_gene_type, -exclude_type
             Exclude genes of this type from the analysis, e.g. pseudogenes
-
     -distance, -d
             Max SNP-to-gene distance allowed (in kb)
-
     -correlation, -cor
             SNP-SNP correlation file. Space separated file with 3 columns,
             first 2 the SNP ids the the 3th the correlation between them.
             Like:
-
             rs6660226 rs11209018 0.089
-
     -pearson_genotypes
             Calculate SNP-SNP correlation with a pearson correlation for
             categorical variables as described on S. Wellek, A. Ziegler, Hum
             Hered 67, 128 (2009).
-
     -use_ld Use Linkage Disequilibrium as measure of SNP-SNP correlation.
             Default is Pearson's correlation.
-
     -lambda lambda value to correct SNP statistics, if genomic control is
             used
-
     -gc_correction
             Correct the SNP pvalues by the genomic control method. It will
             calculate the lambda from the data itself. PLEASE MAKE SURE YOU
             DO NOT FILTER THE SNPS BEFORE RUNNING FORGE OR THE CORRECTION
             MAY BE ERRONEOUS.
-
     -gmt_min_size
             Min number of genes in gene-sets to be analysed. default = 2
-
     -gmt_max_size
             Max number of genes in gene-sets to be analysed. default =
             999999999
-
     -weights, -w
             File with SNP weights. Multiple files with weights can be used
             by providing the -weights for each file. the file with weigths
@@ -243,29 +204,20 @@ Options:
             weights for each SNP and c) finally make sure the weight within
             the gene sum 1. Please note that SNPs without weights will
             internally get the weights set to zero.
-
     -w_header
             Indicate if the SNP weight file has a header.
-
     -weight_by_maf, -w_maf
             Weight each SNP its the minor allele frequency (MAF). The actual
             weight is 1/MAF.
-
   Description:
     TODO
-
    Examples:
     1. Basic Analysis
         To perform a basic gene-based testing with the example files run:
-
-        >perl forge.pl -bfile example/example -assoc example/example.assoc
-        -snpmap example/example.snpmap -out test
-
+        >perl forge.pl -bfile example/example -assoc example/example.assoc -snpmap example/example.snpmap -out test
     2. Adding gene-sets to the analysis
         To perform a basic gene-based testing with the example files run:
-
-        >perl forge.pl -bfile example/example -assoc example/example.assoc
-        -snpmap example/example.snpmap -out test -gmt example/example.gmt
+        >perl forge.pl -bfile example/example -assoc example/example.assoc -snpmap example/example.snpmap -out test -gmt example/example.gmt
 
 OK, so now that you are familiar with the options lets run it!
 To run FORGE with the example files do
