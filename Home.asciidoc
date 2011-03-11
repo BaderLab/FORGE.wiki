@@ -57,13 +57,8 @@ Check our [[development branch|https://github.com/inti/FORGE/tree/dev]], downloa
 * Kim SY, Volsky DJ. PAGE: parametric analysis of gene set enrichment. BMC Bioinformatics. 2005;6:144. 
 * Ideker T, Ozier O, Schwikowski B, Siegel AF: Discovering regulatory and signalling circuits in molecular interaction networks. Bioinformatics 2002, 18 Suppl 1(S233-40).
 
-==== * Data Bases
+==== * Data Bases we use with FORGE
 * Human Protein Reference Dabatase: [[Website|http://www.hprd.org]]
   ** Keshava et al: Human Protein Reference Database--2009 update. Nucleic Acids Res 2009;37:D767–72
 * Ensembl API: [[Website|http://www.ensembl.org/info/docs/api/index.html]]
   ** Rios D, McLaren WM, Chen Y, Birney E, Stabenau A, Flicek P, Cunningham F: A database and API for variation, dense genotyping and resequencing data. BMC Bioinformatics 2010, 11(1):238.
-
-==== * Multiple Testing Correction
-* Efron B: Large-scale simultaneous hypothesis testing: the choice of a null hypothesis. J Am Stat Assoc 2004, 99(465):96-105.
-* Efron B: Correlation and large-scale simultaneous significance testing. J Am Stat Assoc 2007, 102(477):93-103.
-
