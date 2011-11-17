@@ -32,7 +32,6 @@ If you wish to contact us regarding bugs, enquiries on how to use it, perform de
 
 * Download the SNP-to-Gene mapping based on the Ensembl human genome annotation:
   - Download the perl script to perform a new SNP-to-Gene mapping and check [[our tutorial|Tutorials-1:-Make-snp-to-gene-mapping]].
-  - [[Ensembl data base version 56|http://sgdp.iop.kcl.ac.uk/Ensemble_gene_SNP_v56.tar]] ( aprox 2.6 Gb )
   - [[Ensembl data base version 59|https://compbio.brc.iop.kcl.ac.uk:8443/forgeweb/SNPtoGeneAnnotation.tar.gz]] ( aprox 6.8 Gb )
 
 * Download the gsa.pl script to perform the gene-set enrichment analysis. Files are available as [[*.tar.gz|https://github.com/inti/GeneSetAnalysis/tarball/master]] or [[*.zip|https://github.com/inti/GeneSetAnalysis/zipball/master]]. Read [[our tutorial|Tutorials-4:-Gene-Set-Analyses]] on GSA analysis with the FORGE gene p-values and check the [[GSA software wiki page|https://github.com/inti/GeneSetAnalysis/wiki]] for more complete documentation.
