@@ -44,7 +44,7 @@ Check our [[development branch|https://github.com/inti/FORGE/tree/dev]], downloa
 === If you whish to know more details about the methods check out our papers and the references.
 
 ==== * FORGE
-* Inti Pedroso, Anbarasu Lourdusamy, Marcella Rietschel, Markus M Nöthen, Sven Cichon, Peter McGuffin, Ammar Al-Chalabi, Michael R. Barnes, Gerome Breen. Common genetic variants and gene-expression changes associated with bipolar disorder are over-represented in brain signaling pathway genes. Biological Psychiatry. (accepted)
+* Inti Pedroso, Anbarasu Lourdusamy, Marcella Rietschel, Markus M Nöthen, Sven Cichon, Peter McGuffin, Ammar Al-Chalabi, Michael R. Barnes, Gerome Breen. Common genetic variants and gene-expression changes associated with bipolar disorder are over-represented in brain signaling pathway genes. Biological Psychiatry. (2012)[[Article|http://dx.doi.org/10.1016/j.biopsych.2011.12.031]]
 
 ==== * Articles using FORGE
 * Furney, S J, Simmons, A, Breen, G, Pedroso, I, Lunnon, K, Proitsi, P, Hodges, A, Powell, J, Wahlund, L-O, Kloszewska, I, Mecocci, P, Soininen, H, Tsolaki, M, Vellas, B, Spenger, C, Lathrop, M, Shen, L, Kim, S, Saykin, A J, Weiner, M W, Lovestone, S on behalf of the Alzheimer's Disease Neuroimaging Initiative and the AddNeuroMed Consortium. Genome-wide association with MRI atrophy measures as a quantitative trait locus for Alzheimer's disease. Mol Psychiatry. 2010 [[Article|http://dx.doi.org/10.1038/mp.2010.123]]
