@@ -30,9 +30,7 @@ This is an example of a script for generating scores for each gene. For scz data
 
 perl forge.pl \
 
--bfile hapmap_CEU_r23a_filtered
-
- \
+-bfile hapmap_CEU_r23a_filtered \
 
 -assoc scz.info_80.snp.pvalue \
 
@@ -60,9 +58,7 @@ Gene set analysis following step 1.1. on KEGG PATHWAY FOR SCZ
 
 perl gsa.pl \
 
-                                 
-
--gmt KEGG.gmt \ \
+-gmt KEGG.gmt \
 
 -file scz.gene_pvalues \
 
@@ -80,15 +76,11 @@ FORGE 2.0 Gene set analysis, one step, treating each pathwasy as one big gene
 
 perl forge.pl \
 
--bfile hapmap_CEU_r23a_filtered
-
- \
+-bfile hapmap_CEU_r23a_filtered \
 
 -assoc scz.info_80.snp.pvalue \
 
 -gene_type gene_set \
-
- # NOTE THIS IS : “gene_set”
 
 -gmt KEGG.gmt \
 
@@ -98,7 +90,7 @@ perl forge.pl \
 
 -snpmap ENS64_snp2gene.500kb.chr_all \
 
- # NOTE THHIS IS ALL CHROMS
+ # NOTE THIS HAS TO BE THE ALL CHROMOSOMES FILE
 
 -mnd -mnd_max 100000 \
 
