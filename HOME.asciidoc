@@ -4,10 +4,6 @@ FORGE is tool to perform gene based Genome-Wide Association Studies. It allows t
 If you are interesting in learning how to use FORGE please refer to out Tutorial section, if you know how to use it then go straight to the Downloads page.
 Check the references below for more details.
 
-=== The FORGE Web Server 
-It allows users to run easily and without hassle a FORGE GWAS analysis. You will need to upload a file with SNPs and p-values, the analysis will run in our server and the results will get to you by e-mail.
-Find the web server in here [[https://compbio.brc.iop.kcl.ac.uk:8443/forgeweb]]
-
 === Running FORGE
 
 To run FORGE download it here and:
