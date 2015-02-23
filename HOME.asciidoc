@@ -23,7 +23,7 @@ There are 2 wasy to run FORGE.
 FORGE 1.1 Gene Pvalues
 
 This is an example of a script for generating scores for each gene. For scz dataset, for chromosome 1 genes, distance_five_prime=35kb, distance_three_prime=10kb
-
+```
 perl forge.pl \
 
 -bfile hapmap_CEU_r23a_filtered \
@@ -44,7 +44,7 @@ perl forge.pl \
 
 -distance_five_prime 35  \
 -distance_three_prime 10;
-
+```
 
 Once this is done per chromosome (or however you wish to split the data and the SNP mapping files) concatenate all the files to make one big set of results/per disease, containing the ENS id followed by p-value. This is used as input for the next step – the gene set analysis.
 
