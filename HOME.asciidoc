@@ -24,7 +24,7 @@ FORGE 1.1 Gene Pvalues
 
 This is an example of a script for generating scores for each gene. For scz dataset, for chromosome 1 genes, distance_five_prime=35kb, distance_three_prime=10kb
 
-```perl
+```bash
 perl forge.pl -bfile hapmap_CEU_r23a_filtered -assoc scz.info_80.snp.pvalue -out scz.gene_pvalues -gene_type protein_coding -chr 1 -snpmap ENS64_snp2gene.500kb.chr.1 -mnd -mnd_max 100000 -gc_correction -distance_five_prime 35 -distance_three_prime 10
 ```
 
@@ -33,50 +33,18 @@ Once this is done per chromosome (or however you wish to split the data and the 
 FORGE 1.2 Gene set analysis
 
 Gene set analysis following step 1.1. on KEGG PATHWAY FOR SCZ
+
+```bash
+perl gsa.pl -gmt KEGG.gmt -file scz.gene_pvalues -out scz.KEGG -min_size 2 -max_size 200 -gc_correction -mnd -mnd_n 100000
 ```
-perl gsa.pl -gmt KEGG.gmt
-
--file scz.gene_pvalues \
-
--out scz.KEGG \
-
--min_size 2 \
-
--max_size 200 \
-
--gc_correction \
-
--mnd -mnd_n 100000;
 
 FORGE 2.0 Gene set analysis, one step, treating each pathwasy as one big gene
 
-perl forge.pl \
-
--bfile hapmap_CEU_r23a_filtered \
-
--assoc scz.info_80.snp.pvalue \
-
--gene_type gene_set \
-
--gmt KEGG.gmt \
-
- # *.gmt file for KEGG
-
--out scz.KEGG \
-
--snpmap ENS64_snp2gene.500kb.chr_all \
-
- # NOTE THIS HAS TO BE THE ALL CHROMOSOMES FILE
-
--mnd -mnd_max 100000 \
-
--gc_correction \
-
--gmt_min_size 2 -gmt_max_size 200 \
-
--distance_five_prime 35 \
-                           
--distance_three_prime 10;
+```bash
+# *.gmt corresponds to the file for KEGG
+# -snpmap *file*  NOTE THIS HAS TO BE THE ALL CHROMOSOMES FILE
+perl forge.pl -bfile hapmap_CEU_r23a_filtered -assoc scz.info_80.snp.pvalue -gene_type gene_set -gmt KEGG.gmt -out scz.KEGG -snpmap ENS64_snp2gene.500kb.chr_all -mnd -mnd_max 100000 -gc_correction -gmt_min_size 2 -gmt_max_size 200 -distance_five_prime 35 -distance_three_prime 10
+```
 
 
 === Contact Us
