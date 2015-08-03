@@ -72,23 +72,23 @@ Check our [[development branch|https://github.com/inti/FORGE/tree/dev]], downloa
 
 === If you whish to know more details about the methods check out our papers and the references.
 
-==== * FORGE
+==== FORGE
 * Inti Pedroso, Anbarasu Lourdusamy, Marcella Rietschel, Markus M Nöthen, Sven Cichon, Peter McGuffin, Ammar Al-Chalabi, Michael R. Barnes, Gerome Breen. Common genetic variants and gene-expression changes associated with bipolar disorder are over-represented in brain signaling pathway genes. Biological Psychiatry. (2012)[[Article|http://dx.doi.org/10.1016/j.biopsych.2011.12.031]]
 
 * Inti Inal Pedroso, Michael R Barnes, Anbarasu Lourdusamy, Ammar Al-Chalabi, Gerome Breen. FORGE: multivariate calculation of gene-wide p-values from Genome-Wide Association Studies Authors and Affiliations. [[Article|http://biorxiv.org/content/early/2015/07/31/023648]]
 
-==== * Articles using FORGE
+==== Articles using FORGE
 * Furney, S J, Simmons, A, Breen, G, Pedroso, I, Lunnon, K, Proitsi, P, Hodges, A, Powell, J, Wahlund, L-O, Kloszewska, I, Mecocci, P, Soininen, H, Tsolaki, M, Vellas, B, Spenger, C, Lathrop, M, Shen, L, Kim, S, Saykin, A J, Weiner, M W, Lovestone, S on behalf of the Alzheimer's Disease Neuroimaging Initiative and the AddNeuroMed Consortium. Genome-wide association with MRI atrophy measures as a quantitative trait locus for Alzheimer's disease. Mol Psychiatry. 2010 [[Article|http://dx.doi.org/10.1038/mp.2010.123]]
 
  
-==== * General References of Gene-Set and Network Analyses
+==== General References of Gene-Set and Network Analyses
 * Wang K, Li M, Hakonarson H (2010) Analysing biological pathways in genome-wide association studies. Nat Rev Genet 11: 843-854.
 * Pedroso I: Gaining a pathway insight into genetic association data. Edited by Breen G, Barnes MR. Clifton N.J., USA, Humana Press, 2010, pp 373–382
 * Pedroso I, Breen G: Gene Set Analysis and Network Analysis for Genome-Wide Association Studies. Edited by Al-Chalabi A, Almasy L. Cold Spring Harbor Laboratory Press, 2009, 
 * Kim SY, Volsky DJ. PAGE: parametric analysis of gene set enrichment. BMC Bioinformatics. 2005;6:144. 
 * Ideker T, Ozier O, Schwikowski B, Siegel AF: Discovering regulatory and signalling circuits in molecular interaction networks. Bioinformatics 2002, 18 Suppl 1(S233-40).
 
-==== * Data Bases we use with FORGE
+==== Data Bases we use with FORGE
 * Human Protein Reference Dabatase: [[Website|http://www.hprd.org]]
   ** Keshava et al: Human Protein Reference Database--2009 update. Nucleic Acids Res 2009;37:D767–72
 * Ensembl API: [[Website|http://www.ensembl.org/info/docs/api/index.html]]
