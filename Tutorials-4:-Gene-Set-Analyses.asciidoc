@@ -107,7 +107,7 @@ DESCRIPTION
 
 To run the software do
  
- perl gsa.pl -gmt example/example.gmt -file example/example_gene_pvalues.txt -o example/example.out
+ perl gsa.pl -gmt example/example.gmt -file example/exampl.gene_pvals -o example/example.out
  Wed Oct  6 17:18:21 2010Running version  [ 0.1 ] of GSA perl script
  Wed Oct  6 17:18:21 2010Will analyses Gene-set between [ 10 ] and [ 99999999 ] in size
  Wed Oct  6 17:18:21 2010Gene-set statistics set to [ mean ]
